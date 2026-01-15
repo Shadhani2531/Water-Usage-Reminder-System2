@@ -1,0 +1,508 @@
+id,name,mobile,state,district,village,crop,waterSource,growthStage,registeredAt
+1,Anjali Chauhan,9240873919,Karnataka,Mangalore,Surathkal,Maize,Sprinkler,Sowing,2025-02-14 10:58:00
+2,Seema Pillai,7745501851,Uttar Pradesh,Varanasi,Lanka,Tomato,Well,Harvesting,2025-01-10 03:54:00
+3,Aarti Nair,7367453060,Rajasthan,Jaipur,Malviya Nagar,Wheat,Canal,Vegetative,2025-03-04 03:34:00
+4,Mahesh Thakur,7012131878,Rajasthan,Jaipur,Malviya Nagar,Pulses,Canal,Sowing,2025-04-18 22:47:00
+5,Seema Thakur,8055402156,Rajasthan,Udaipur,Dabok,Maize,Canal,Sowing,2025-07-10 03:07:00
+6,Komal Sharma,7673412785,Bihar,Patna,Danapur,Sugarcane,Drip,Flowering,2025-08-20 02:27:00
+7,Mahesh Mishra,9187228775,Tamil Nadu,Madurai,Thiruparankundram,Sugarcane,Drip,Flowering,2025-09-24 03:02:00
+8,Arjun Choudhary,9679383598,Rajasthan,Udaipur,Dabok,Maize,Sprinkler,Flowering,2025-06-11 03:19:00
+9,Prakash Chauhan,8087239386,Bihar,Gaya,Bodh Gaya,Soybean,Canal,Flowering,2025-01-05 04:10:00
+10,Pooja Shukla,9641983426,Punjab,Amritsar,Hall Bazaar,Maize,Sprinkler,Vegetative,2025-02-20 03:41:00
+11,Ramesh Nair,8083893388,Tamil Nadu,Madurai,Thiruparankundram,Wheat,Rainfed,Flowering,2025-02-03 20:44:00
+12,Komal Pillai,8487863301,Punjab,Amritsar,Ranjit Avenue,Tomato,Well,Flowering,2025-03-24 16:58:00
+13,Ravi Yadav,9737158088,Karnataka,Mysore,KRS,Soybean,Canal,Harvesting,2025-04-18 06:52:00
+14,Ramesh Yadav,8133243772,Karnataka,Mysore,Nanjangud,Tomato,Sprinkler,Harvesting,2025-03-15 14:00:00
+15,Suraj Kumar,8819546990,Maharashtra,Mumbai,Bandra,Sugarcane,Well,Sowing,2025-09-20 20:25:00
+16,Geeta Chauhan,9568048587,Punjab,Ludhiana,Jagraon,Tomato,Well,Sowing,2025-04-09 01:05:00
+17,Seema Shukla,8719230371,Uttar Pradesh,Varanasi,Lanka,Pulses,Well,Flowering,2025-01-26 15:12:00
+18,Prakash Singh,8364963802,Punjab,Ludhiana,Kila Raipur,Rice,Canal,Harvesting,2025-09-27 12:06:00
+19,Anjali Pillai,8358614344,Uttar Pradesh,Varanasi,Lanka,Maize,Rainfed,Harvesting,2025-05-14 10:10:00
+20,Pooja Bose,8228384533,Maharashtra,Mumbai,Kurla,Tomato,Sprinkler,Vegetative,2025-08-23 09:56:00
+21,Nitin Singh,8992115950,Punjab,Ludhiana,Kila Raipur,Soybean,Canal,Flowering,2025-02-08 17:49:00
+22,Geeta Pillai,9492156021,Maharashtra,Mumbai,Kurla,Maize,Well,Sowing,2025-04-20 23:07:00
+23,Vikram Nair,8091671944,Bihar,Patna,Danapur,Onion,Rainfed,Flowering,2025-06-05 04:29:00
+24,Kiran Sharma,9680932323,Tamil Nadu,Chennai,Velachery,Cotton,Drip,Harvesting,2025-07-31 18:00:00
+25,Prakash Bose,8900880292,Uttar Pradesh,Varanasi,Godowlia,Sugarcane,Drip,Sowing,2025-04-29 23:36:00
+26,Anjali Shukla,8469721858,Bihar,Patna,Kankarbagh,Wheat,Sprinkler,Vegetative,2025-07-04 10:30:00
+27,Vikram Reddy,7553820886,Rajasthan,Udaipur,Hiran Magri,Maize,Rainfed,Vegetative,2025-02-16 20:13:00
+28,Anjali Yadav,7582554795,Uttar Pradesh,Varanasi,Godowlia,Maize,Well,Harvesting,2025-02-14 04:11:00
+29,Suresh Reddy,8134672583,Uttar Pradesh,Lucknow,Chowk,Tomato,Sprinkler,Sowing,2025-01-04 19:36:00
+30,Anjali Kumar,7541980169,Karnataka,Mysore,KRS,Sugarcane,Canal,Harvesting,2025-08-20 22:07:00
+31,Vikram Das,8996920551,Gujarat,Ahmedabad,Maninagar,Soybean,Well,Flowering,2025-04-23 09:10:00
+32,Nitin Gupta,8083504999,Uttar Pradesh,Lucknow,Alambagh,Rice,Drip,Flowering,2025-08-18 19:26:00
+33,Ramesh Sharma,9987899873,Bihar,Gaya,Bodh Gaya,Soybean,Rainfed,Vegetative,2025-03-29 20:02:00
+34,Arjun Yadav,9951561438,Rajasthan,Udaipur,Hiran Magri,Maize,Sprinkler,Flowering,2025-09-09 04:58:00
+35,Komal Jain,9179493499,Rajasthan,Udaipur,Dabok,Onion,Sprinkler,Sowing,2025-07-27 05:36:00
+36,Nitin Pillai,9601185944,Tamil Nadu,Chennai,Velachery,Pulses,Rainfed,Sowing,2025-01-14 20:22:00
+37,Pooja Pillai,9035092467,Tamil Nadu,Madurai,Anna Nagar,Maize,Rainfed,Harvesting,2025-09-14 15:47:00
+38,Seema Bose,7984769752,Punjab,Amritsar,Ranjit Avenue,Tomato,Rainfed,Flowering,2025-07-15 08:17:00
+39,Sunita Singh,7640410107,Rajasthan,Udaipur,Hiran Magri,Sugarcane,Well,Flowering,2025-07-20 21:15:00
+40,Aarti Patil,7612475753,Uttar Pradesh,Lucknow,Chowk,Sugarcane,Drip,Flowering,2025-08-22 23:44:00
+41,Geeta Patil,9624110859,Punjab,Amritsar,Hall Bazaar,Maize,Rainfed,Vegetative,2025-03-22 06:36:00
+42,Suraj Bose,7683670611,Punjab,Amritsar,Ranjit Avenue,Maize,Well,Sowing,2025-02-28 14:06:00
+43,Neha Shukla,9657769427,Karnataka,Bangalore,Whitefield,Soybean,Rainfed,Sowing,2025-07-05 03:19:00
+44,Neha Patel,7125363353,Punjab,Amritsar,Hall Bazaar,Cotton,Canal,Flowering,2025-07-18 23:27:00
+45,Aarti Singh,7800494551,Maharashtra,Nashik,Sinnar,Wheat,Well,Harvesting,2025-03-01 06:59:00
+46,Aarti Nair,9378750239,Rajasthan,Udaipur,Dabok,Sugarcane,Sprinkler,Harvesting,2025-08-28 15:10:00
+47,Anjali Sharma,9016218057,Tamil Nadu,Chennai,Velachery,Maize,Drip,Flowering,2025-07-07 02:14:00
+48,Komal Reddy,8875721115,Uttar Pradesh,Varanasi,Lanka,Cotton,Canal,Harvesting,2025-09-09 12:39:00
+49,Ramesh Shukla,7638673879,Rajasthan,Jaipur,Malviya Nagar,Rice,Canal,Flowering,2025-06-25 12:31:00
+50,Arjun Chauhan,8600415088,Rajasthan,Udaipur,Hiran Magri,Pulses,Well,Flowering,2025-02-15 04:09:00
+51,Ravi Patel,8060761699,Uttar Pradesh,Lucknow,Chowk,Pulses,Sprinkler,Harvesting,2025-04-01 23:57:00
+52,Komal Shukla,9372139443,Punjab,Amritsar,Hall Bazaar,Wheat,Rainfed,Harvesting,2025-08-13 20:47:00
+53,Anjali Patel,8756543132,Bihar,Patna,Danapur,Pulses,Rainfed,Harvesting,2025-08-24 14:31:00
+54,Mahesh Jain,7595936571,Uttar Pradesh,Lucknow,Chowk,Cotton,Sprinkler,Flowering,2025-03-21 05:38:00
+55,Prakash Pillai,7987316990,Karnataka,Mysore,Nanjangud,Cotton,Rainfed,Sowing,2025-05-03 20:12:00
+56,Kiran Sharma,9456848755,Punjab,Amritsar,Ranjit Avenue,Rice,Drip,Sowing,2025-08-11 21:07:00
+57,Pooja Das,9297377345,Uttar Pradesh,Lucknow,Alambagh,Soybean,Rainfed,Sowing,2025-05-29 05:05:00
+58,Neha Reddy,7979004821,Maharashtra,Nashik,Sinnar,Cotton,Canal,Vegetative,2025-01-23 00:38:00
+59,Geeta Reddy,9498231014,Tamil Nadu,Chennai,Tambaram,Tomato,Rainfed,Harvesting,2025-05-17 06:08:00
+60,Sunita Jain,8592719513,Maharashtra,Nashik,Sinnar,Soybean,Canal,Vegetative,2025-07-21 12:42:00
+61,Geeta Reddy,7750662378,Maharashtra,Mumbai,Bandra,Cotton,Well,Sowing,2025-07-21 16:04:00
+62,Mahesh Mishra,8107181319,Gujarat,Surat,Varachha,Maize,Well,Vegetative,2025-01-02 06:04:00
+63,Arjun Gupta,9666034922,Karnataka,Bangalore,Whitefield,Onion,Well,Flowering,2025-03-21 12:15:00
+64,Prakash Verma,7560266847,Gujarat,Surat,Varachha,Tomato,Sprinkler,Harvesting,2025-08-18 09:21:00
+65,Seema Patel,7027466360,Bihar,Patna,Kankarbagh,Pulses,Drip,Flowering,2025-03-02 08:12:00
+66,Suraj Sharma,7426030881,Gujarat,Ahmedabad,Gandhinagar,Wheat,Rainfed,Sowing,2025-05-26 02:11:00
+67,Suresh Sharma,9432167584,Bihar,Gaya,Bodh Gaya,Cotton,Canal,Sowing,2025-07-21 07:54:00
+68,Geeta Mishra,8704920796,Uttar Pradesh,Varanasi,Lanka,Wheat,Sprinkler,Vegetative,2025-08-02 01:01:00
+69,Seema Thakur,8722535631,Punjab,Amritsar,Ranjit Avenue,Cotton,Drip,Vegetative,2025-06-18 00:41:00
+70,Rajesh Yadav,9566455586,Rajasthan,Jaipur,Amer,Sugarcane,Rainfed,Harvesting,2025-09-28 22:01:00
+71,Ramesh Sharma,8105816919,Bihar,Gaya,Rampur,Rice,Drip,Sowing,2025-01-29 01:03:00
+72,Prakash Shukla,9849783712,Uttar Pradesh,Varanasi,Lanka,Sugarcane,Rainfed,Vegetative,2025-04-14 02:31:00
+73,Sunita Patil,7666225059,Gujarat,Ahmedabad,Maninagar,Rice,Sprinkler,Sowing,2025-03-01 13:32:00
+74,Rajesh Das,8585764903,Uttar Pradesh,Varanasi,Lanka,Sugarcane,Canal,Vegetative,2025-08-07 11:16:00
+75,Anjali Das,9099718397,Rajasthan,Udaipur,Hiran Magri,Maize,Well,Sowing,2025-09-19 17:58:00
+76,Meena Nair,7394809714,Gujarat,Surat,Katargam,Soybean,Well,Flowering,2025-01-25 04:12:00
+77,Suresh Reddy,9952297165,Maharashtra,Nashik,Sinnar,Onion,Well,Harvesting,2025-05-06 11:38:00
+78,Vikram Chauhan,7391362663,Punjab,Amritsar,Hall Bazaar,Sugarcane,Sprinkler,Vegetative,2025-05-17 22:22:00
+79,Vikram Shukla,9620738793,Punjab,Ludhiana,Kila Raipur,Pulses,Well,Harvesting,2025-02-03 07:23:00
+80,Geeta Thakur,7595049425,Maharashtra,Pune,Shirur,Cotton,Sprinkler,Sowing,2025-07-02 17:55:00
+81,Mahesh Patel,7785210835,Tamil Nadu,Madurai,Anna Nagar,Rice,Sprinkler,Sowing,2025-06-21 01:09:00
+82,Pooja Singh,9314084401,Maharashtra,Mumbai,Kurla,Tomato,Drip,Sowing,2025-07-29 18:27:00
+83,Sunita Singh,9309968565,Tamil Nadu,Chennai,Velachery,Pulses,Drip,Flowering,2025-04-27 14:45:00
+84,Arjun Gupta,8584754309,Tamil Nadu,Chennai,Tambaram,Maize,Drip,Vegetative,2025-05-28 19:20:00
+85,Anjali Jain,8448529456,Maharashtra,Nashik,Sinnar,Onion,Sprinkler,Flowering,2025-04-09 07:27:00
+86,Mahesh Desai,9853200154,Tamil Nadu,Chennai,Velachery,Wheat,Well,Vegetative,2025-01-14 01:45:00
+87,Rajesh Mishra,8211162882,Bihar,Patna,Kankarbagh,Tomato,Sprinkler,Vegetative,2025-08-29 10:08:00
+88,Mahesh Choudhary,9171247902,Maharashtra,Nashik,Yeola,Soybean,Rainfed,Harvesting,2025-01-21 23:00:00
+89,Sunita Verma,9378754308,Uttar Pradesh,Lucknow,Alambagh,Pulses,Canal,Vegetative,2025-06-06 08:12:00
+90,Neha Thakur,8155207961,Maharashtra,Mumbai,Kurla,Rice,Drip,Vegetative,2025-08-11 15:49:00
+91,Kiran Reddy,7919916794,Uttar Pradesh,Lucknow,Chowk,Rice,Well,Flowering,2025-01-02 23:11:00
+92,Prakash Reddy,7745024583,Punjab,Amritsar,Ranjit Avenue,Onion,Rainfed,Sowing,2025-05-16 12:19:00
+93,Vikram Reddy,9094845598,Uttar Pradesh,Varanasi,Lanka,Soybean,Rainfed,Harvesting,2025-06-26 16:11:00
+94,Suresh Bose,7167189226,Tamil Nadu,Madurai,Thiruparankundram,Pulses,Rainfed,Flowering,2025-08-02 00:16:00
+95,Suresh Bose,9416481486,Punjab,Ludhiana,Jagraon,Pulses,Canal,Sowing,2025-03-19 15:40:00
+96,Suresh Desai,9074576054,Tamil Nadu,Chennai,Velachery,Pulses,Well,Harvesting,2025-02-02 00:03:00
+97,Ramesh Yadav,7272651349,Uttar Pradesh,Lucknow,Alambagh,Cotton,Well,Vegetative,2025-07-24 12:49:00
+98,Kiran Choudhary,9329344042,Uttar Pradesh,Varanasi,Godowlia,Onion,Canal,Sowing,2025-01-07 23:11:00
+99,Prakash Gupta,8448153634,Tamil Nadu,Chennai,Velachery,Tomato,Sprinkler,Flowering,2025-01-04 14:12:00
+100,Neha Chauhan,7011400433,Rajasthan,Jaipur,Malviya Nagar,Soybean,Well,Vegetative,2025-07-09 22:30:00
+101,Ravi Kumar,7687345419,Punjab,Ludhiana,Kila Raipur,Cotton,Rainfed,Harvesting,2025-07-24 10:29:00
+102,Komal Verma,9172862107,Uttar Pradesh,Varanasi,Godowlia,Onion,Rainfed,Harvesting,2025-04-11 14:48:00
+103,Seema Das,7072718562,Uttar Pradesh,Varanasi,Lanka,Onion,Well,Flowering,2025-06-29 18:18:00
+104,Ravi Thakur,8407538836,Uttar Pradesh,Lucknow,Alambagh,Soybean,Drip,Vegetative,2025-07-21 04:45:00
+105,Pooja Verma,7832651123,Maharashtra,Nashik,Sinnar,Maize,Well,Flowering,2025-02-15 23:35:00
+106,Mahesh Patel,9782605339,Uttar Pradesh,Varanasi,Godowlia,Rice,Sprinkler,Vegetative,2025-01-03 06:08:00
+107,Mahesh Patil,9029860870,Maharashtra,Nashik,Yeola,Rice,Canal,Sowing,2025-05-31 20:41:00
+108,Kiran Patil,8543291212,Uttar Pradesh,Lucknow,Alambagh,Pulses,Rainfed,Harvesting,2025-01-26 20:12:00
+109,Sunita Kumar,9939087837,Bihar,Patna,Kankarbagh,Sugarcane,Canal,Flowering,2025-09-22 10:32:00
+110,Neha Das,9695545362,Gujarat,Surat,Varachha,Onion,Rainfed,Sowing,2025-06-08 02:40:00
+111,Ravi Kumar,8101144012,Karnataka,Bangalore,Hebbal,Pulses,Drip,Vegetative,2025-03-06 22:43:00
+112,Neha Shukla,9375022304,Punjab,Ludhiana,Kila Raipur,Sugarcane,Drip,Flowering,2025-07-31 17:30:00
+113,Anjali Choudhary,9752868540,Tamil Nadu,Madurai,Thiruparankundram,Tomato,Well,Sowing,2025-04-01 09:33:00
+114,Suraj Desai,9944596992,Tamil Nadu,Madurai,Thiruparankundram,Sugarcane,Canal,Vegetative,2025-04-02 21:47:00
+115,Meena Singh,7210088461,Punjab,Ludhiana,Kila Raipur,Pulses,Drip,Vegetative,2025-09-21 10:02:00
+116,Prakash Mishra,9177841343,Punjab,Amritsar,Hall Bazaar,Wheat,Well,Flowering,2025-09-08 04:06:00
+117,Rajesh Pillai,9029499281,Punjab,Amritsar,Hall Bazaar,Rice,Canal,Flowering,2025-03-03 06:59:00
+118,Ravi Yadav,9514368584,Rajasthan,Udaipur,Hiran Magri,Sugarcane,Sprinkler,Sowing,2025-06-27 11:59:00
+119,Seema Gupta,8083104041,Uttar Pradesh,Lucknow,Chowk,Maize,Canal,Flowering,2025-09-20 18:13:00
+120,Neha Shukla,7809207069,Uttar Pradesh,Lucknow,Alambagh,Maize,Drip,Sowing,2025-09-26 06:59:00
+121,Ravi Pillai,7652612458,Bihar,Patna,Kankarbagh,Sugarcane,Drip,Sowing,2025-07-29 11:07:00
+122,Nitin Kumar,8658251193,Maharashtra,Nashik,Baglan,Tomato,Well,Sowing,2025-09-08 17:37:00
+123,Prakash Gupta,9872016801,Uttar Pradesh,Varanasi,Lanka,Maize,Well,Vegetative,2025-02-04 20:59:00
+124,Suresh Gupta,7725105099,Bihar,Gaya,Bodh Gaya,Soybean,Canal,Harvesting,2025-05-03 08:40:00
+125,Komal Sharma,9896983974,Karnataka,Bangalore,Whitefield,Pulses,Drip,Sowing,2025-04-29 07:06:00
+126,Prakash Das,7160473263,Tamil Nadu,Chennai,Tambaram,Wheat,Sprinkler,Harvesting,2025-06-20 17:30:00
+127,Pooja Jain,9929973844,Tamil Nadu,Madurai,Anna Nagar,Pulses,Rainfed,Harvesting,2025-09-09 08:02:00
+128,Seema Sharma,7815420804,Uttar Pradesh,Varanasi,Lanka,Soybean,Well,Vegetative,2025-08-23 11:42:00
+129,Rajesh Chauhan,9978602857,Karnataka,Mysore,KRS,Maize,Drip,Flowering,2025-01-18 01:35:00
+130,Suresh Shukla,9374688407,Rajasthan,Udaipur,Hiran Magri,Sugarcane,Sprinkler,Flowering,2025-07-31 07:59:00
+131,Pooja Patel,7100748078,Tamil Nadu,Chennai,Tambaram,Soybean,Rainfed,Sowing,2025-06-24 18:47:00
+132,Rajesh Desai,9717169304,Uttar Pradesh,Lucknow,Alambagh,Cotton,Well,Flowering,2025-07-11 06:51:00
+133,Arjun Thakur,9352874313,Maharashtra,Mumbai,Andheri,Pulses,Rainfed,Flowering,2025-09-26 06:01:00
+134,Suresh Verma,7217714931,Bihar,Patna,Kankarbagh,Sugarcane,Rainfed,Harvesting,2025-04-30 09:37:00
+135,Pooja Desai,8710640523,Tamil Nadu,Chennai,Tambaram,Wheat,Rainfed,Harvesting,2025-03-17 15:23:00
+136,Nitin Reddy,7414917815,Punjab,Ludhiana,Kila Raipur,Onion,Drip,Sowing,2025-04-22 00:11:00
+137,Suresh Patil,7422965272,Tamil Nadu,Chennai,Tambaram,Soybean,Canal,Flowering,2025-01-21 10:26:00
+138,Mahesh Pillai,8270655966,Tamil Nadu,Chennai,Tambaram,Cotton,Drip,Flowering,2025-03-08 06:59:00
+139,Mahesh Gupta,8439916456,Gujarat,Surat,Varachha,Onion,Sprinkler,Sowing,2025-05-11 10:19:00
+140,Pooja Patil,9002776177,Maharashtra,Mumbai,Andheri,Onion,Well,Harvesting,2025-03-30 02:14:00
+141,Komal Nair,9403518314,Punjab,Amritsar,Ranjit Avenue,Rice,Canal,Flowering,2025-06-12 22:04:00
+142,Aarti Patil,7083342336,Tamil Nadu,Madurai,Thiruparankundram,Onion,Canal,Sowing,2025-05-03 13:00:00
+143,Suraj Pillai,8161581710,Maharashtra,Nashik,Sinnar,Sugarcane,Rainfed,Harvesting,2025-09-01 08:25:00
+144,Seema Yadav,8152503329,Karnataka,Mysore,KRS,Maize,Drip,Harvesting,2025-06-06 16:17:00
+145,Rajesh Das,8853572506,Punjab,Ludhiana,Kila Raipur,Pulses,Sprinkler,Flowering,2025-09-15 08:22:00
+146,Ramesh Jain,8704106846,Gujarat,Vadodara,Gotri,Wheat,Canal,Sowing,2025-05-21 15:48:00
+147,Sunita Bose,9002764483,Gujarat,Surat,Varachha,Soybean,Sprinkler,Vegetative,2025-08-24 06:42:00
+148,Meena Desai,8777845960,Punjab,Amritsar,Hall Bazaar,Pulses,Sprinkler,Sowing,2025-01-25 12:09:00
+149,Prakash Nair,8243717565,Gujarat,Surat,Katargam,Tomato,Canal,Vegetative,2025-03-06 06:06:00
+150,Sunita Patil,8289897794,Karnataka,Bangalore,Whitefield,Tomato,Sprinkler,Sowing,2025-09-03 01:00:00
+151,Arjun Chauhan,7470038645,Bihar,Gaya,Bodh Gaya,Rice,Drip,Harvesting,2025-03-30 20:24:00
+152,Geeta Das,9431630995,Punjab,Ludhiana,Kila Raipur,Soybean,Drip,Sowing,2025-04-18 15:12:00
+153,Pooja Singh,7991696239,Gujarat,Surat,Varachha,Soybean,Canal,Vegetative,2025-05-05 09:15:00
+154,Suresh Jain,8687038609,Tamil Nadu,Chennai,Tambaram,Pulses,Canal,Vegetative,2025-07-09 02:30:00
+155,Rajesh Gupta,9535608731,Uttar Pradesh,Lucknow,Chowk,Wheat,Sprinkler,Harvesting,2025-01-23 11:39:00
+156,Pooja Patil,7204600387,Bihar,Gaya,Bodh Gaya,Pulses,Sprinkler,Vegetative,2025-09-15 19:31:00
+157,Komal Sharma,8627923132,Punjab,Amritsar,Hall Bazaar,Sugarcane,Well,Sowing,2025-07-18 03:26:00
+158,Meena Reddy,8580773774,Karnataka,Mangalore,Ullal,Cotton,Canal,Harvesting,2025-01-12 16:41:00
+159,Arjun Singh,7595251773,Gujarat,Vadodara,Fatehganj,Soybean,Well,Harvesting,2025-01-04 21:37:00
+160,Geeta Gupta,7496401747,Maharashtra,Mumbai,Andheri,Tomato,Rainfed,Sowing,2025-09-09 20:30:00
+161,Anjali Nair,9809065100,Punjab,Amritsar,Hall Bazaar,Tomato,Canal,Flowering,2025-03-15 17:59:00
+162,Komal Patil,8888767529,Uttar Pradesh,Varanasi,Godowlia,Sugarcane,Well,Sowing,2025-05-17 07:38:00
+163,Arjun Gupta,7707078062,Gujarat,Surat,Katargam,Cotton,Rainfed,Sowing,2025-09-28 15:20:00
+164,Geeta Gupta,7098416104,Gujarat,Vadodara,Fatehganj,Wheat,Canal,Vegetative,2025-07-03 10:56:00
+165,Pooja Das,8705675786,Tamil Nadu,Madurai,Thiruparankundram,Sugarcane,Rainfed,Harvesting,2025-06-23 06:23:00
+166,Vikram Reddy,8974026083,Punjab,Amritsar,Hall Bazaar,Soybean,Well,Flowering,2025-06-23 20:15:00
+167,Suraj Patil,9039678894,Bihar,Patna,Kankarbagh,Soybean,Well,Harvesting,2025-03-26 19:51:00
+168,Suresh Gupta,7712604039,Karnataka,Mysore,Nanjangud,Tomato,Rainfed,Sowing,2025-01-07 08:52:00
+169,Pooja Chauhan,8755270322,Gujarat,Surat,Varachha,Onion,Rainfed,Vegetative,2025-01-31 12:06:00
+170,Komal Chauhan,7535822794,Maharashtra,Pune,Maval,Pulses,Rainfed,Sowing,2025-06-13 16:03:00
+171,Suresh Gupta,8691206402,Tamil Nadu,Chennai,Velachery,Maize,Rainfed,Vegetative,2025-07-15 12:34:00
+172,Anjali Patil,9909776499,Maharashtra,Nashik,Sinnar,Rice,Canal,Flowering,2025-09-09 11:55:00
+173,Ravi Kumar,9223154813,Karnataka,Mangalore,Surathkal,Cotton,Sprinkler,Sowing,2025-08-02 05:57:00
+174,Nitin Pillai,9383897478,Punjab,Amritsar,Ranjit Avenue,Rice,Rainfed,Sowing,2025-08-19 09:56:00
+175,Suresh Pillai,8922416206,Maharashtra,Mumbai,Bandra,Rice,Rainfed,Flowering,2025-06-17 06:00:00
+176,Ramesh Shukla,8002930329,Gujarat,Vadodara,Fatehganj,Pulses,Rainfed,Vegetative,2025-05-04 02:57:00
+177,Ramesh Patil,8639930431,Tamil Nadu,Chennai,Velachery,Sugarcane,Sprinkler,Sowing,2025-01-16 00:24:00
+178,Anjali Patil,7073706132,Maharashtra,Mumbai,Andheri,Pulses,Rainfed,Vegetative,2025-09-12 01:20:00
+179,Sunita Nair,7204355436,Rajasthan,Udaipur,Dabok,Soybean,Drip,Flowering,2025-03-15 21:24:00
+180,Pooja Choudhary,8755469518,Punjab,Ludhiana,Kila Raipur,Onion,Sprinkler,Flowering,2025-02-09 23:22:00
+181,Vikram Pillai,7861843179,Maharashtra,Mumbai,Kurla,Tomato,Drip,Harvesting,2025-05-04 17:54:00
+182,Geeta Gupta,9861955713,Rajasthan,Udaipur,Hiran Magri,Onion,Drip,Sowing,2025-02-22 01:51:00
+183,Anjali Bose,9874546829,Punjab,Amritsar,Hall Bazaar,Soybean,Rainfed,Vegetative,2025-03-12 17:25:00
+184,Seema Singh,8001504978,Bihar,Gaya,Rampur,Tomato,Well,Harvesting,2025-06-20 07:42:00
+185,Rajesh Gupta,9048525532,Rajasthan,Udaipur,Dabok,Cotton,Drip,Flowering,2025-05-31 16:54:00
+186,Arjun Mishra,9389019504,Tamil Nadu,Madurai,Thiruparankundram,Cotton,Rainfed,Vegetative,2025-03-12 16:18:00
+187,Prakash Shukla,9026357480,Maharashtra,Nashik,Yeola,Soybean,Canal,Harvesting,2025-06-26 12:05:00
+188,Seema Pillai,7182133586,Punjab,Amritsar,Hall Bazaar,Tomato,Sprinkler,Vegetative,2025-05-17 02:03:00
+189,Meena Mishra,9518695465,Karnataka,Mysore,Nanjangud,Wheat,Canal,Flowering,2025-09-09 11:31:00
+190,Seema Thakur,8972789196,Rajasthan,Jaipur,Malviya Nagar,Soybean,Drip,Vegetative,2025-04-23 19:17:00
+191,Neha Sharma,7172362845,Gujarat,Vadodara,Fatehganj,Wheat,Rainfed,Sowing,2025-06-25 02:10:00
+192,Aarti Chauhan,8960633959,Karnataka,Bangalore,Whitefield,Pulses,Sprinkler,Harvesting,2025-08-17 03:46:00
+193,Prakash Das,9757376642,Tamil Nadu,Madurai,Anna Nagar,Soybean,Canal,Sowing,2025-08-13 06:09:00
+194,Aarti Kumar,9660322477,Maharashtra,Mumbai,Kurla,Rice,Sprinkler,Vegetative,2025-03-06 19:11:00
+195,Arjun Das,7573510784,Rajasthan,Udaipur,Hiran Magri,Soybean,Drip,Harvesting,2025-02-06 15:08:00
+196,Meena Kumar,8307854731,Punjab,Ludhiana,Kila Raipur,Rice,Rainfed,Flowering,2025-08-01 23:42:00
+197,Meena Reddy,8303076640,Punjab,Amritsar,Ranjit Avenue,Sugarcane,Well,Sowing,2025-09-14 19:19:00
+198,Sunita Yadav,7982624461,Bihar,Gaya,Rampur,Maize,Drip,Sowing,2025-08-05 07:42:00
+199,Geeta Pillai,9137091074,Uttar Pradesh,Lucknow,Alambagh,Pulses,Drip,Vegetative,2025-01-11 01:57:00
+200,Komal Thakur,8280300464,Uttar Pradesh,Lucknow,Chowk,Wheat,Canal,Harvesting,2025-08-08 01:47:00
+201,Seema Pillai,9292111064,Tamil Nadu,Madurai,Thiruparankundram,Pulses,Sprinkler,Flowering,2025-08-08 19:50:00
+202,Suraj Patil,9601030843,Punjab,Amritsar,Ranjit Avenue,Onion,Drip,Harvesting,2025-03-24 18:22:00
+203,Sunita Bose,9165819304,Rajasthan,Udaipur,Hiran Magri,Wheat,Sprinkler,Sowing,2025-02-13 15:22:00
+204,Rajesh Pillai,7571313409,Punjab,Ludhiana,Kila Raipur,Tomato,Sprinkler,Sowing,2025-03-24 17:36:00
+205,Sunita Patil,9812004062,Karnataka,Mangalore,Surathkal,Wheat,Well,Sowing,2025-07-30 05:23:00
+206,Prakash Gupta,9683754476,Uttar Pradesh,Lucknow,Alambagh,Sugarcane,Canal,Harvesting,2025-07-10 02:06:00
+207,Suresh Singh,9568486492,Rajasthan,Udaipur,Dabok,Onion,Canal,Sowing,2025-07-19 08:38:00
+208,Aarti Patel,8247299120,Punjab,Ludhiana,Jagraon,Soybean,Rainfed,Harvesting,2025-07-01 19:36:00
+209,Arjun Verma,8871117311,Tamil Nadu,Madurai,Anna Nagar,Sugarcane,Sprinkler,Vegetative,2025-02-10 15:44:00
+210,Pooja Thakur,9224571101,Punjab,Amritsar,Ranjit Avenue,Soybean,Canal,Harvesting,2025-07-19 08:36:00
+211,Meena Shukla,8254610643,Uttar Pradesh,Varanasi,Godowlia,Pulses,Well,Harvesting,2025-02-08 09:04:00
+212,Mahesh Patel,8111498300,Tamil Nadu,Madurai,Anna Nagar,Cotton,Sprinkler,Vegetative,2025-03-23 10:05:00
+213,Sunita Sharma,8230985394,Punjab,Ludhiana,Jagraon,Soybean,Canal,Harvesting,2025-08-10 22:58:00
+214,Neha Jain,8191893989,Tamil Nadu,Chennai,Tambaram,Pulses,Rainfed,Sowing,2025-08-23 18:56:00
+215,Neha Bose,8517613179,Uttar Pradesh,Varanasi,Godowlia,Pulses,Well,Harvesting,2025-01-03 08:00:00
+216,Ramesh Yadav,7420431432,Bihar,Gaya,Bodh Gaya,Tomato,Drip,Flowering,2025-07-19 01:37:00
+217,Nitin Nair,8761341564,Gujarat,Surat,Katargam,Rice,Drip,Sowing,2025-04-02 16:05:00
+218,Anjali Pillai,7107245789,Tamil Nadu,Chennai,Velachery,Cotton,Well,Sowing,2025-05-09 08:04:00
+219,Anjali Patel,7559676085,Gujarat,Ahmedabad,Gandhinagar,Rice,Rainfed,Flowering,2025-03-05 21:25:00
+220,Nitin Bose,7531574178,Tamil Nadu,Chennai,Velachery,Onion,Rainfed,Flowering,2025-07-01 17:14:00
+221,Arjun Thakur,7732740394,Karnataka,Mysore,Nanjangud,Maize,Well,Harvesting,2025-08-07 08:29:00
+222,Prakash Pillai,9094239518,Karnataka,Mysore,Nanjangud,Tomato,Well,Harvesting,2025-02-02 17:09:00
+223,Vikram Nair,7859690040,Rajasthan,Udaipur,Dabok,Maize,Well,Flowering,2025-07-08 10:16:00
+224,Geeta Thakur,8346463021,Rajasthan,Udaipur,Dabok,Soybean,Well,Vegetative,2025-04-21 06:11:00
+225,Geeta Jain,8205182174,Tamil Nadu,Madurai,Thiruparankundram,Tomato,Sprinkler,Flowering,2025-06-21 06:55:00
+226,Suresh Singh,7189804269,Rajasthan,Udaipur,Hiran Magri,Sugarcane,Well,Sowing,2025-07-29 12:51:00
+227,Nitin Chauhan,8231730022,Rajasthan,Udaipur,Hiran Magri,Cotton,Rainfed,Vegetative,2025-03-12 15:07:00
+228,Ravi Gupta,7179350028,Uttar Pradesh,Varanasi,Godowlia,Wheat,Sprinkler,Flowering,2025-04-19 12:07:00
+229,Komal Gupta,8578899068,Punjab,Ludhiana,Jagraon,Rice,Sprinkler,Vegetative,2025-08-25 20:01:00
+230,Aarti Bose,9282968122,Maharashtra,Mumbai,Kurla,Maize,Well,Flowering,2025-02-06 03:24:00
+231,Prakash Kumar,7257108193,Rajasthan,Jaipur,Malviya Nagar,Tomato,Rainfed,Flowering,2025-02-06 15:27:00
+232,Vikram Desai,9445446557,Punjab,Ludhiana,Kila Raipur,Pulses,Rainfed,Vegetative,2025-05-18 01:52:00
+233,Ramesh Yadav,9787192870,Rajasthan,Udaipur,Dabok,Onion,Rainfed,Harvesting,2025-03-17 21:06:00
+234,Meena Pillai,8922190376,Rajasthan,Jaipur,Malviya Nagar,Sugarcane,Canal,Flowering,2025-06-23 10:19:00
+235,Kiran Sharma,7824123440,Tamil Nadu,Chennai,Tambaram,Pulses,Canal,Flowering,2025-06-18 10:25:00
+236,Rajesh Sharma,8370515059,Gujarat,Ahmedabad,Maninagar,Sugarcane,Sprinkler,Harvesting,2025-03-11 11:39:00
+237,Ravi Yadav,7028023042,Bihar,Gaya,Bodh Gaya,Cotton,Well,Harvesting,2025-09-27 14:58:00
+238,Sunita Yadav,9823073614,Gujarat,Vadodara,Fatehganj,Pulses,Sprinkler,Harvesting,2025-03-10 22:30:00
+239,Ravi Gupta,9541146967,Rajasthan,Jaipur,Malviya Nagar,Wheat,Rainfed,Sowing,2025-02-07 04:35:00
+240,Nitin Nair,9320203150,Bihar,Gaya,Bodh Gaya,Maize,Drip,Sowing,2025-07-16 06:04:00
+241,Sunita Sharma,8992304557,Bihar,Patna,Kankarbagh,Maize,Rainfed,Harvesting,2025-03-12 03:23:00
+242,Pooja Chauhan,9919826612,Karnataka,Bangalore,Hebbal,Sugarcane,Canal,Flowering,2025-06-23 12:37:00
+243,Prakash Jain,7413784747,Punjab,Ludhiana,Kila Raipur,Rice,Drip,Vegetative,2025-03-13 05:09:00
+244,Nitin Yadav,7738974551,Tamil Nadu,Madurai,Thiruparankundram,Maize,Canal,Harvesting,2025-09-12 09:55:00
+245,Mahesh Chauhan,7451554440,Karnataka,Mysore,Nanjangud,Tomato,Canal,Flowering,2025-08-02 21:06:00
+246,Suraj Nair,8487766955,Tamil Nadu,Madurai,Thiruparankundram,Pulses,Well,Vegetative,2025-01-01 00:46:00
+247,Vikram Yadav,9178145974,Bihar,Patna,Danapur,Soybean,Drip,Flowering,2025-03-20 10:35:00
+248,Ramesh Singh,8236130423,Uttar Pradesh,Varanasi,Godowlia,Maize,Well,Sowing,2025-03-21 05:44:00
+249,Anjali Thakur,7291052930,Rajasthan,Udaipur,Hiran Magri,Pulses,Drip,Harvesting,2025-09-25 23:31:00
+250,Neha Patil,7054025513,Karnataka,Mysore,Nanjangud,Rice,Sprinkler,Flowering,2025-05-24 23:05:00
+251,Ravi Shukla,8800576495,Punjab,Amritsar,Ranjit Avenue,Onion,Well,Vegetative,2025-02-04 01:42:00
+252,Ramesh Nair,8858118672,Karnataka,Bangalore,Whitefield,Pulses,Rainfed,Vegetative,2025-01-23 06:30:00
+253,Kiran Sharma,9532858241,Karnataka,Bangalore,Hebbal,Rice,Drip,Flowering,2025-04-10 16:42:00
+254,Prakash Mishra,7301495934,Bihar,Patna,Danapur,Onion,Well,Vegetative,2025-01-31 01:00:00
+255,Geeta Reddy,8993762811,Bihar,Patna,Danapur,Sugarcane,Sprinkler,Vegetative,2025-08-02 05:45:00
+256,Ramesh Kumar,7303969342,Rajasthan,Udaipur,Dabok,Pulses,Drip,Sowing,2025-08-01 00:22:00
+257,Mahesh Pillai,8183277215,Gujarat,Ahmedabad,Maninagar,Wheat,Well,Flowering,2025-06-28 01:52:00
+258,Anjali Singh,9506440729,Gujarat,Ahmedabad,Maninagar,Pulses,Drip,Sowing,2025-07-28 08:05:00
+259,Mahesh Bose,8586949861,Punjab,Amritsar,Hall Bazaar,Soybean,Rainfed,Harvesting,2025-03-26 05:51:00
+260,Komal Gupta,8697992058,Rajasthan,Jaipur,Amer,Soybean,Well,Vegetative,2025-04-16 17:44:00
+261,Kiran Thakur,7386447460,Bihar,Gaya,Rampur,Pulses,Drip,Flowering,2025-02-01 19:18:00
+262,Arjun Gupta,8464235632,Punjab,Amritsar,Ranjit Avenue,Onion,Well,Harvesting,2025-05-06 14:46:00
+263,Suresh Nair,7576523076,Rajasthan,Jaipur,Malviya Nagar,Wheat,Well,Vegetative,2025-03-22 07:37:00
+264,Pooja Pillai,7444013958,Uttar Pradesh,Lucknow,Alambagh,Rice,Rainfed,Flowering,2025-06-21 05:06:00
+265,Mahesh Pillai,7709544629,Bihar,Patna,Danapur,Rice,Sprinkler,Sowing,2025-01-05 02:21:00
+266,Kiran Jain,9151503711,Maharashtra,Mumbai,Bandra,Sugarcane,Rainfed,Harvesting,2025-04-09 17:40:00
+267,Seema Verma,8192209487,Tamil Nadu,Madurai,Anna Nagar,Maize,Rainfed,Flowering,2025-08-02 07:32:00
+268,Ramesh Choudhary,9115193994,Gujarat,Surat,Varachha,Tomato,Well,Flowering,2025-05-15 01:31:00
+269,Prakash Yadav,9779709219,Karnataka,Mysore,Nanjangud,Maize,Drip,Flowering,2025-08-02 17:18:00
+270,Rajesh Mishra,9347597950,Gujarat,Surat,Varachha,Sugarcane,Rainfed,Sowing,2025-06-16 10:26:00
+271,Meena Choudhary,9188166426,Uttar Pradesh,Lucknow,Alambagh,Cotton,Canal,Vegetative,2025-02-21 21:48:00
+272,Pooja Thakur,7649696832,Maharashtra,Nashik,Yeola,Maize,Canal,Vegetative,2025-02-01 05:00:00
+273,Seema Das,7019731015,Gujarat,Ahmedabad,Maninagar,Pulses,Sprinkler,Harvesting,2025-08-22 05:40:00
+274,Arjun Mishra,8725063036,Tamil Nadu,Chennai,Tambaram,Wheat,Sprinkler,Sowing,2025-01-04 02:41:00
+275,Neha Desai,7602091385,Gujarat,Surat,Varachha,Cotton,Rainfed,Vegetative,2025-09-07 22:58:00
+276,Suresh Sharma,8135196726,Tamil Nadu,Chennai,Tambaram,Tomato,Well,Harvesting,2025-06-06 17:52:00
+277,Rajesh Yadav,9130848944,Maharashtra,Mumbai,Kurla,Wheat,Canal,Flowering,2025-02-22 08:27:00
+278,Nitin Patil,9092802075,Maharashtra,Nashik,Sinnar,Rice,Canal,Flowering,2025-06-28 15:40:00
+279,Kiran Jain,9038176487,Karnataka,Mangalore,Ullal,Pulses,Sprinkler,Flowering,2025-08-06 10:08:00
+280,Vikram Chauhan,9012146503,Tamil Nadu,Madurai,Anna Nagar,Maize,Drip,Vegetative,2025-01-18 14:51:00
+281,Meena Kumar,7055480118,Rajasthan,Udaipur,Dabok,Soybean,Sprinkler,Vegetative,2025-02-13 12:26:00
+282,Kiran Gupta,9315619172,Gujarat,Ahmedabad,Maninagar,Sugarcane,Canal,Flowering,2025-07-02 15:00:00
+283,Prakash Desai,7046955003,Punjab,Ludhiana,Jagraon,Onion,Well,Flowering,2025-06-05 21:08:00
+284,Suresh Pillai,7722980746,Rajasthan,Udaipur,Dabok,Maize,Canal,Sowing,2025-02-13 12:04:00
+285,Geeta Das,9202490317,Uttar Pradesh,Lucknow,Chowk,Pulses,Canal,Harvesting,2025-04-20 22:07:00
+286,Arjun Nair,8076448848,Maharashtra,Nashik,Sinnar,Pulses,Rainfed,Harvesting,2025-07-19 08:10:00
+287,Suresh Choudhary,8243801091,Gujarat,Ahmedabad,Maninagar,Cotton,Canal,Flowering,2025-03-03 01:20:00
+288,Vikram Kumar,7603264941,Karnataka,Mangalore,Surathkal,Tomato,Well,Sowing,2025-07-16 10:20:00
+289,Prakash Gupta,8882845193,Uttar Pradesh,Varanasi,Godowlia,Cotton,Drip,Vegetative,2025-02-08 16:50:00
+290,Anjali Mishra,7784855850,Punjab,Amritsar,Hall Bazaar,Soybean,Well,Harvesting,2025-05-10 02:00:00
+291,Kiran Bose,7121215853,Gujarat,Ahmedabad,Maninagar,Maize,Drip,Harvesting,2025-09-26 13:01:00
+292,Aarti Bose,8887012122,Rajasthan,Jaipur,Malviya Nagar,Soybean,Drip,Harvesting,2025-04-19 06:49:00
+293,Suraj Yadav,7161367933,Karnataka,Bangalore,Whitefield,Soybean,Rainfed,Harvesting,2025-08-24 05:50:00
+294,Suraj Desai,9023794218,Karnataka,Bangalore,Hebbal,Rice,Sprinkler,Sowing,2025-04-13 15:57:00
+295,Neha Shukla,9049930822,Punjab,Amritsar,Hall Bazaar,Soybean,Well,Vegetative,2025-08-12 02:11:00
+296,Geeta Yadav,9405303294,Uttar Pradesh,Lucknow,Chowk,Cotton,Sprinkler,Harvesting,2025-01-13 04:57:00
+297,Geeta Patil,7709131585,Tamil Nadu,Madurai,Thiruparankundram,Tomato,Drip,Vegetative,2025-03-14 23:29:00
+298,Prakash Verma,8132923575,Karnataka,Mysore,KRS,Pulses,Drip,Harvesting,2025-07-12 20:39:00
+299,Meena Nair,8664537679,Uttar Pradesh,Lucknow,Chowk,Onion,Canal,Sowing,2025-09-03 13:13:00
+300,Ramesh Desai,7746504321,Rajasthan,Jaipur,Amer,Sugarcane,Drip,Harvesting,2025-08-30 07:47:00
+301,Anjali Gupta,7005037717,Karnataka,Mangalore,Surathkal,Soybean,Canal,Flowering,2025-08-23 12:56:00
+302,Suraj Shukla,9818660258,Uttar Pradesh,Varanasi,Lanka,Onion,Sprinkler,Flowering,2025-01-02 20:08:00
+303,Ramesh Thakur,9035149747,Gujarat,Surat,Varachha,Sugarcane,Well,Vegetative,2025-08-24 01:21:00
+304,Mahesh Shukla,9286213331,Maharashtra,Mumbai,Kurla,Cotton,Sprinkler,Harvesting,2025-02-11 12:43:00
+305,Kiran Mishra,7835297515,Karnataka,Mysore,KRS,Rice,Canal,Harvesting,2025-02-05 16:54:00
+306,Mahesh Sharma,9038171732,Uttar Pradesh,Lucknow,Alambagh,Pulses,Rainfed,Harvesting,2025-01-21 09:07:00
+307,Prakash Das,8005140891,Punjab,Ludhiana,Kila Raipur,Sugarcane,Sprinkler,Sowing,2025-09-16 19:44:00
+308,Arjun Jain,8030544302,Tamil Nadu,Madurai,Thiruparankundram,Tomato,Sprinkler,Flowering,2025-03-25 06:02:00
+309,Ramesh Choudhary,7113276939,Rajasthan,Udaipur,Dabok,Maize,Drip,Flowering,2025-06-23 19:58:00
+310,Anjali Choudhary,8665888883,Punjab,Ludhiana,Kila Raipur,Rice,Well,Harvesting,2025-08-03 06:04:00
+311,Komal Reddy,7442305713,Maharashtra,Nashik,Yeola,Tomato,Rainfed,Flowering,2025-08-31 22:23:00
+312,Kiran Yadav,8284629426,Gujarat,Vadodara,Gotri,Sugarcane,Sprinkler,Harvesting,2025-02-15 18:22:00
+313,Aarti Desai,7064188544,Karnataka,Mysore,KRS,Rice,Rainfed,Vegetative,2025-01-20 18:35:00
+314,Kiran Gupta,8902406923,Punjab,Ludhiana,Kila Raipur,Cotton,Drip,Harvesting,2025-01-28 17:26:00
+315,Komal Pillai,9933120678,Tamil Nadu,Chennai,Tambaram,Onion,Rainfed,Vegetative,2025-01-31 19:52:00
+316,Komal Chauhan,8297471042,Punjab,Ludhiana,Kila Raipur,Sugarcane,Rainfed,Sowing,2025-07-13 19:39:00
+317,Suraj Singh,8774557228,Punjab,Ludhiana,Kila Raipur,Onion,Drip,Vegetative,2025-07-14 23:24:00
+318,Nitin Reddy,8636456846,Tamil Nadu,Madurai,Anna Nagar,Cotton,Rainfed,Vegetative,2025-09-19 00:48:00
+319,Meena Patel,9312769642,Tamil Nadu,Madurai,Anna Nagar,Tomato,Drip,Flowering,2025-09-03 17:24:00
+320,Vikram Patel,8561331525,Maharashtra,Nashik,Yeola,Wheat,Sprinkler,Vegetative,2025-02-01 05:24:00
+321,Mahesh Patel,7417674416,Punjab,Ludhiana,Kila Raipur,Tomato,Drip,Flowering,2025-08-01 12:44:00
+322,Suresh Mishra,9030007527,Karnataka,Mysore,Nanjangud,Tomato,Rainfed,Vegetative,2025-03-14 09:03:00
+323,Aarti Desai,8879537931,Karnataka,Bangalore,Hebbal,Onion,Rainfed,Sowing,2025-02-15 15:45:00
+324,Vikram Jain,9005397465,Tamil Nadu,Chennai,Tambaram,Sugarcane,Well,Flowering,2025-06-22 21:36:00
+325,Komal Das,7492731836,Bihar,Gaya,Bodh Gaya,Sugarcane,Drip,Harvesting,2025-08-03 12:45:00
+326,Suraj Jain,8097168868,Uttar Pradesh,Varanasi,Lanka,Tomato,Rainfed,Flowering,2025-08-04 06:41:00
+327,Meena Singh,7757797919,Punjab,Amritsar,Ranjit Avenue,Pulses,Sprinkler,Flowering,2025-06-28 15:41:00
+328,Seema Desai,8019026415,Tamil Nadu,Madurai,Anna Nagar,Cotton,Well,Harvesting,2025-08-07 17:40:00
+329,Meena Shukla,8736013822,Gujarat,Vadodara,Gotri,Maize,Rainfed,Sowing,2025-06-25 11:35:00
+330,Suraj Sharma,9831542315,Karnataka,Bangalore,Hebbal,Maize,Drip,Flowering,2025-04-09 11:33:00
+331,Arjun Kumar,9066860881,Uttar Pradesh,Varanasi,Godowlia,Onion,Well,Sowing,2025-08-21 22:50:00
+332,Komal Thakur,7680552040,Rajasthan,Jaipur,Amer,Sugarcane,Sprinkler,Harvesting,2025-04-21 21:12:00
+333,Meena Pillai,8644206916,Rajasthan,Udaipur,Hiran Magri,Maize,Well,Harvesting,2025-08-01 09:23:00
+334,Anjali Sharma,7909437516,Gujarat,Vadodara,Gotri,Tomato,Rainfed,Sowing,2025-04-28 02:14:00
+335,Rajesh Reddy,9372248855,Tamil Nadu,Chennai,Velachery,Rice,Sprinkler,Harvesting,2025-04-25 11:22:00
+336,Anjali Thakur,7013937855,Bihar,Patna,Kankarbagh,Tomato,Well,Harvesting,2025-03-17 11:37:00
+337,Komal Choudhary,8905686630,Punjab,Ludhiana,Kila Raipur,Maize,Canal,Vegetative,2025-05-14 01:00:00
+338,Nitin Singh,9441229807,Maharashtra,Mumbai,Kurla,Soybean,Sprinkler,Sowing,2025-05-14 10:12:00
+339,Ravi Gupta,8099062690,Punjab,Ludhiana,Jagraon,Tomato,Rainfed,Vegetative,2025-08-19 15:48:00
+340,Suraj Yadav,9452615107,Punjab,Ludhiana,Kila Raipur,Wheat,Canal,Harvesting,2025-06-20 11:10:00
+341,Geeta Reddy,8488629524,Uttar Pradesh,Varanasi,Godowlia,Wheat,Sprinkler,Harvesting,2025-03-30 11:11:00
+342,Neha Pillai,9134647414,Uttar Pradesh,Varanasi,Lanka,Rice,Drip,Sowing,2025-02-11 00:17:00
+343,Arjun Choudhary,8408780713,Maharashtra,Nashik,Yeola,Soybean,Sprinkler,Sowing,2025-06-27 19:37:00
+344,Prakash Chauhan,8739609659,Uttar Pradesh,Varanasi,Godowlia,Onion,Well,Sowing,2025-01-25 19:13:00
+345,Kiran Singh,8670489452,Karnataka,Mysore,KRS,Tomato,Canal,Harvesting,2025-07-02 18:37:00
+346,Geeta Chauhan,9175098529,Rajasthan,Udaipur,Dabok,Sugarcane,Sprinkler,Sowing,2025-06-28 15:01:00
+347,Sunita Das,9615831990,Maharashtra,Nashik,Yeola,Wheat,Sprinkler,Vegetative,2025-05-10 16:08:00
+348,Komal Mishra,7681275050,Punjab,Ludhiana,Jagraon,Wheat,Canal,Sowing,2025-02-03 13:09:00
+349,Arjun Singh,8786029343,Maharashtra,Nashik,Baglan,Cotton,Canal,Harvesting,2025-04-13 18:09:00
+350,Ravi Shukla,7884383547,Bihar,Patna,Danapur,Cotton,Sprinkler,Vegetative,2025-05-29 09:07:00
+351,Meena Sharma,7249812125,Uttar Pradesh,Varanasi,Lanka,Tomato,Canal,Vegetative,2025-08-13 14:59:00
+352,Suraj Gupta,8273059440,Bihar,Gaya,Rampur,Soybean,Canal,Flowering,2025-03-17 11:24:00
+353,Neha Singh,7037312892,Gujarat,Ahmedabad,Maninagar,Wheat,Drip,Sowing,2025-05-15 22:25:00
+354,Geeta Das,8011545073,Bihar,Patna,Kankarbagh,Onion,Rainfed,Sowing,2025-01-20 15:25:00
+355,Mahesh Das,8935736587,Tamil Nadu,Madurai,Thiruparankundram,Wheat,Well,Sowing,2025-06-26 07:37:00
+356,Anjali Reddy,8829254800,Rajasthan,Udaipur,Dabok,Wheat,Sprinkler,Flowering,2025-02-01 21:15:00
+357,Pooja Reddy,9270623632,Gujarat,Ahmedabad,Maninagar,Cotton,Drip,Vegetative,2025-03-20 22:40:00
+358,Seema Singh,7948173006,Karnataka,Mysore,KRS,Wheat,Well,Vegetative,2025-05-25 07:13:00
+359,Nitin Gupta,7818606216,Rajasthan,Udaipur,Dabok,Onion,Rainfed,Sowing,2025-06-02 22:10:00
+360,Ramesh Chauhan,8593827541,Bihar,Gaya,Rampur,Cotton,Sprinkler,Sowing,2025-01-07 19:46:00
+361,Suresh Desai,7478457529,Rajasthan,Jaipur,Malviya Nagar,Tomato,Sprinkler,Sowing,2025-03-20 02:29:00
+362,Arjun Chauhan,8539117513,Tamil Nadu,Madurai,Thiruparankundram,Sugarcane,Rainfed,Harvesting,2025-06-11 23:19:00
+363,Nitin Pillai,9918612851,Karnataka,Mangalore,Ullal,Rice,Drip,Flowering,2025-03-14 03:48:00
+364,Aarti Desai,7542892437,Gujarat,Vadodara,Fatehganj,Onion,Drip,Flowering,2025-01-10 22:54:00
+365,Ravi Pillai,8158679458,Maharashtra,Nashik,Sinnar,Maize,Canal,Vegetative,2025-01-14 23:52:00
+366,Seema Singh,9529756925,Uttar Pradesh,Lucknow,Alambagh,Tomato,Sprinkler,Harvesting,2025-04-15 07:17:00
+367,Neha Nair,7268023070,Rajasthan,Udaipur,Dabok,Maize,Sprinkler,Flowering,2025-01-17 12:36:00
+368,Ravi Reddy,8449856142,Tamil Nadu,Madurai,Anna Nagar,Soybean,Sprinkler,Flowering,2025-08-13 04:28:00
+369,Pooja Jain,8125536082,Gujarat,Ahmedabad,Maninagar,Soybean,Rainfed,Vegetative,2025-01-11 12:05:00
+370,Ravi Sharma,9290404077,Bihar,Gaya,Rampur,Rice,Well,Sowing,2025-04-21 19:03:00
+371,Prakash Jain,7980933259,Rajasthan,Udaipur,Hiran Magri,Soybean,Sprinkler,Vegetative,2025-06-07 08:46:00
+372,Sunita Patil,8120081951,Maharashtra,Nashik,Yeola,Rice,Well,Flowering,2025-02-16 14:10:00
+373,Vikram Patel,8602492619,Bihar,Patna,Kankarbagh,Tomato,Canal,Sowing,2025-01-30 09:17:00
+374,Aarti Gupta,8528913133,Uttar Pradesh,Varanasi,Lanka,Soybean,Well,Harvesting,2025-08-27 00:14:00
+375,Mahesh Kumar,8467958876,Karnataka,Bangalore,Hebbal,Onion,Rainfed,Harvesting,2025-05-04 16:47:00
+376,Geeta Shukla,7656217529,Tamil Nadu,Chennai,Tambaram,Soybean,Canal,Vegetative,2025-04-05 20:12:00
+377,Sunita Das,7260251587,Rajasthan,Udaipur,Hiran Magri,Maize,Rainfed,Sowing,2025-02-25 21:40:00
+378,Vikram Yadav,8376787248,Maharashtra,Pune,Indapur,Maize,Drip,Harvesting,2025-03-06 06:34:00
+379,Komal Patel,9619267406,Karnataka,Bangalore,Hebbal,Tomato,Sprinkler,Harvesting,2025-02-17 04:13:00
+380,Komal Chauhan,9210006923,Uttar Pradesh,Varanasi,Lanka,Rice,Rainfed,Harvesting,2025-08-12 12:20:00
+381,Sunita Shukla,8336634312,Gujarat,Surat,Katargam,Onion,Drip,Vegetative,2025-04-23 11:02:00
+382,Mahesh Singh,8666353391,Uttar Pradesh,Lucknow,Chowk,Maize,Drip,Vegetative,2025-03-29 10:49:00
+383,Aarti Patel,9314549326,Tamil Nadu,Chennai,Velachery,Rice,Sprinkler,Flowering,2025-03-31 03:03:00
+384,Suraj Shukla,8710145362,Uttar Pradesh,Lucknow,Alambagh,Sugarcane,Sprinkler,Flowering,2025-02-22 08:18:00
+385,Komal Shukla,8878554192,Punjab,Ludhiana,Kila Raipur,Cotton,Drip,Flowering,2025-05-11 18:56:00
+386,Vikram Gupta,9594590135,Punjab,Amritsar,Ranjit Avenue,Onion,Sprinkler,Vegetative,2025-05-01 01:02:00
+387,Aarti Patil,8333315435,Punjab,Ludhiana,Kila Raipur,Onion,Sprinkler,Sowing,2025-01-10 07:55:00
+388,Anjali Das,7743506618,Bihar,Patna,Kankarbagh,Sugarcane,Rainfed,Flowering,2025-02-23 16:31:00
+389,Suraj Shukla,7973022492,Karnataka,Bangalore,Hebbal,Cotton,Rainfed,Flowering,2025-05-24 14:48:00
+390,Suraj Patil,7167498921,Gujarat,Surat,Katargam,Pulses,Rainfed,Harvesting,2025-06-21 08:42:00
+391,Ramesh Shukla,7455954709,Bihar,Gaya,Bodh Gaya,Maize,Canal,Flowering,2025-05-16 10:49:00
+392,Geeta Bose,8102792809,Bihar,Gaya,Rampur,Pulses,Rainfed,Flowering,2025-01-27 09:04:00
+393,Meena Mishra,7998445733,Uttar Pradesh,Lucknow,Alambagh,Onion,Canal,Harvesting,2025-02-12 16:46:00
+394,Vikram Choudhary,9545186827,Uttar Pradesh,Varanasi,Godowlia,Wheat,Drip,Sowing,2025-07-28 21:10:00
+395,Geeta Patel,8515351096,Rajasthan,Jaipur,Amer,Sugarcane,Well,Flowering,2025-09-04 17:46:00
+396,Neha Gupta,8815864177,Gujarat,Ahmedabad,Gandhinagar,Maize,Rainfed,Flowering,2025-06-07 05:39:00
+397,Pooja Gupta,7923922066,Bihar,Patna,Kankarbagh,Cotton,Canal,Sowing,2025-01-10 20:16:00
+398,Rajesh Nair,9072347891,Tamil Nadu,Madurai,Thiruparankundram,Soybean,Rainfed,Vegetative,2025-02-05 01:21:00
+399,Sunita Choudhary,9890578317,Uttar Pradesh,Lucknow,Chowk,Onion,Sprinkler,Vegetative,2025-01-01 15:35:00
+400,Prakash Sharma,8681757909,Gujarat,Vadodara,Gotri,Wheat,Rainfed,Vegetative,2025-07-09 05:29:00
+401,Suraj Yadav,8420598337,Karnataka,Bangalore,Whitefield,Rice,Rainfed,Vegetative,2025-03-09 03:25:00
+402,Neha Yadav,8696197261,Rajasthan,Udaipur,Dabok,Rice,Canal,Vegetative,2025-09-01 12:55:00
+403,Anjali Sharma,7952608507,Bihar,Patna,Danapur,Onion,Sprinkler,Harvesting,2025-07-10 16:11:00
+404,Neha Sharma,7436095125,Tamil Nadu,Madurai,Anna Nagar,Tomato,Rainfed,Harvesting,2025-06-14 13:34:00
+405,Seema Singh,8404243956,Uttar Pradesh,Lucknow,Alambagh,Onion,Canal,Vegetative,2025-03-29 18:32:00
+406,Rajesh Yadav,8022489331,Bihar,Patna,Danapur,Cotton,Drip,Flowering,2025-06-26 15:08:00
+407,Suraj Chauhan,9113695357,Uttar Pradesh,Varanasi,Godowlia,Tomato,Well,Flowering,2025-06-19 17:31:00
+408,Nitin Desai,8924095399,Punjab,Amritsar,Hall Bazaar,Pulses,Sprinkler,Sowing,2025-03-15 23:08:00
+409,Kiran Gupta,8882543538,Gujarat,Surat,Katargam,Wheat,Rainfed,Flowering,2025-03-29 06:43:00
+410,Prakash Gupta,9995281410,Gujarat,Surat,Katargam,Rice,Sprinkler,Vegetative,2025-06-22 09:25:00
+411,Vikram Patel,9948045608,Maharashtra,Pune,Maval,Soybean,Rainfed,Flowering,2025-01-01 09:00:00
+412,Kiran Reddy,9696869448,Karnataka,Mangalore,Surathkal,Pulses,Well,Harvesting,2025-06-08 07:33:00
+413,Komal Das,8270026083,Bihar,Patna,Danapur,Soybean,Sprinkler,Flowering,2025-08-17 13:04:00
+414,Meena Sharma,8809962696,Tamil Nadu,Chennai,Velachery,Sugarcane,Sprinkler,Sowing,2025-04-03 00:27:00
+415,Seema Bose,7889741939,Karnataka,Mysore,Nanjangud,Onion,Drip,Vegetative,2025-06-11 13:28:00
+416,Sunita Jain,8412539015,Uttar Pradesh,Lucknow,Chowk,Onion,Well,Flowering,2025-04-24 22:54:00
+417,Rajesh Nair,9250338242,Rajasthan,Udaipur,Dabok,Rice,Sprinkler,Sowing,2025-04-23 02:54:00
+418,Arjun Desai,7323426952,Uttar Pradesh,Varanasi,Godowlia,Pulses,Well,Flowering,2025-01-17 21:38:00
+419,Sunita Das,7751148001,Punjab,Ludhiana,Jagraon,Soybean,Well,Vegetative,2025-09-17 04:28:00
+420,Aarti Shukla,9446063574,Tamil Nadu,Chennai,Velachery,Cotton,Sprinkler,Flowering,2025-08-07 03:09:00
+421,Pooja Pillai,9679606572,Punjab,Amritsar,Ranjit Avenue,Rice,Drip,Harvesting,2025-03-06 10:15:00
+422,Geeta Shukla,8665660112,Tamil Nadu,Chennai,Velachery,Tomato,Drip,Harvesting,2025-07-05 21:39:00
+423,Meena Patel,9292400743,Bihar,Patna,Danapur,Onion,Drip,Flowering,2025-01-06 02:43:00
+424,Neha Chauhan,9052855529,Maharashtra,Mumbai,Kurla,Pulses,Sprinkler,Flowering,2025-08-28 16:32:00
+425,Ravi Mishra,8774970635,Punjab,Amritsar,Hall Bazaar,Rice,Rainfed,Harvesting,2025-08-02 02:03:00
+426,Aarti Mishra,8440356068,Gujarat,Ahmedabad,Gandhinagar,Maize,Rainfed,Flowering,2025-06-26 20:04:00
+427,Geeta Nair,7329268204,Tamil Nadu,Chennai,Velachery,Sugarcane,Rainfed,Harvesting,2025-03-03 23:11:00
+428,Geeta Bose,7060278908,Tamil Nadu,Chennai,Velachery,Wheat,Well,Vegetative,2025-07-31 13:55:00
+429,Vikram Mishra,8368749465,Bihar,Gaya,Rampur,Wheat,Well,Harvesting,2025-03-04 10:46:00
+430,Geeta Chauhan,9662901829,Maharashtra,Nashik,Yeola,Maize,Sprinkler,Sowing,2025-09-08 01:57:00
+431,Ramesh Patel,8640061072,Karnataka,Mysore,KRS,Soybean,Sprinkler,Sowing,2025-03-20 00:45:00
+432,Anjali Chauhan,7154929756,Bihar,Patna,Danapur,Maize,Well,Flowering,2025-05-15 08:07:00
+433,Kiran Choudhary,8679539030,Uttar Pradesh,Varanasi,Lanka,Maize,Canal,Flowering,2025-07-21 15:35:00
+434,Ramesh Yadav,7261912891,Rajasthan,Jaipur,Malviya Nagar,Tomato,Rainfed,Vegetative,2025-01-16 01:52:00
+435,Suresh Pillai,9914660573,Karnataka,Bangalore,Whitefield,Rice,Rainfed,Sowing,2025-09-25 03:16:00
+436,Ravi Singh,7623827378,Rajasthan,Jaipur,Amer,Sugarcane,Drip,Vegetative,2025-09-25 18:20:00
+437,Anjali Verma,9981487057,Rajasthan,Udaipur,Dabok,Onion,Well,Vegetative,2025-07-31 07:11:00
+438,Suraj Patil,8723399917,Punjab,Ludhiana,Jagraon,Onion,Well,Vegetative,2025-07-22 20:35:00
+439,Suresh Mishra,8460954290,Tamil Nadu,Madurai,Anna Nagar,Tomato,Canal,Vegetative,2025-05-15 19:55:00
+440,Kiran Das,7269138412,Rajasthan,Jaipur,Malviya Nagar,Onion,Rainfed,Harvesting,2025-05-10 02:52:00
+441,Kiran Yadav,7662345978,Punjab,Ludhiana,Kila Raipur,Pulses,Drip,Vegetative,2025-08-18 01:46:00
+442,Seema Thakur,8248539890,Tamil Nadu,Chennai,Velachery,Onion,Canal,Sowing,2025-02-16 18:01:00
+443,Ramesh Reddy,9544857668,Uttar Pradesh,Lucknow,Chowk,Sugarcane,Drip,Vegetative,2025-08-09 04:13:00
+444,Anjali Reddy,9493841072,Gujarat,Vadodara,Fatehganj,Rice,Well,Sowing,2025-04-02 04:16:00
+445,Suraj Thakur,7294546638,Maharashtra,Mumbai,Bandra,Sugarcane,Sprinkler,Harvesting,2025-02-20 06:06:00
+446,Sunita Patil,7884223359,Rajasthan,Jaipur,Amer,Tomato,Drip,Harvesting,2025-06-03 08:16:00
+447,Rajesh Desai,8630922045,Tamil Nadu,Madurai,Thiruparankundram,Onion,Well,Sowing,2025-06-29 09:10:00
+448,Neha Reddy,8858311034,Gujarat,Surat,Katargam,Cotton,Drip,Vegetative,2025-06-10 23:26:00
+449,Geeta Patil,9015630884,Uttar Pradesh,Lucknow,Alambagh,Rice,Sprinkler,Harvesting,2025-07-09 20:19:00
+450,Aarti Desai,8523858367,Karnataka,Bangalore,Whitefield,Cotton,Well,Flowering,2025-01-30 15:24:00
+451,Neha Nair,9949222230,Uttar Pradesh,Varanasi,Godowlia,Pulses,Well,Vegetative,2025-05-06 00:06:00
+452,Geeta Chauhan,7823644048,Maharashtra,Mumbai,Andheri,Maize,Canal,Harvesting,2025-07-21 22:10:00
+453,Pooja Bose,8411068185,Tamil Nadu,Madurai,Thiruparankundram,Pulses,Well,Flowering,2025-04-26 23:03:00
+454,Seema Bose,9287182982,Rajasthan,Jaipur,Malviya Nagar,Cotton,Rainfed,Harvesting,2025-09-12 03:17:00
+455,Suraj Nair,7825254632,Maharashtra,Pune,Shirur,Rice,Sprinkler,Flowering,2025-03-12 12:05:00
+456,Suraj Shukla,7272370581,Maharashtra,Nashik,Baglan,Onion,Well,Vegetative,2025-03-19 15:53:00
+457,Kiran Thakur,8775066744,Bihar,Gaya,Rampur,Maize,Rainfed,Harvesting,2025-04-08 19:29:00
+458,Pooja Sharma,9233553136,Tamil Nadu,Chennai,Velachery,Pulses,Sprinkler,Harvesting,2025-08-04 18:14:00
+459,Geeta Bose,8395068209,Rajasthan,Jaipur,Malviya Nagar,Wheat,Well,Harvesting,2025-02-06 00:33:00
+460,Prakash Pillai,7258285305,Gujarat,Ahmedabad,Gandhinagar,Onion,Sprinkler,Harvesting,2025-01-01 21:43:00
+461,Neha Mishra,8199843798,Rajasthan,Jaipur,Malviya Nagar,Maize,Canal,Sowing,2025-02-17 01:26:00
+462,Suresh Mishra,8398401370,Tamil Nadu,Madurai,Thiruparankundram,Sugarcane,Rainfed,Sowing,2025-05-21 06:41:00
+463,Komal Singh,8148196968,Gujarat,Ahmedabad,Gandhinagar,Maize,Sprinkler,Flowering,2025-04-15 09:48:00
+464,Anjali Reddy,7582224947,Uttar Pradesh,Varanasi,Lanka,Wheat,Rainfed,Vegetative,2025-02-21 00:57:00
+465,Anjali Bose,9487674212,Gujarat,Vadodara,Gotri,Tomato,Rainfed,Vegetative,2025-09-03 20:12:00
+466,Kiran Choudhary,8871950302,Gujarat,Ahmedabad,Gandhinagar,Cotton,Drip,Vegetative,2025-05-24 16:11:00
+467,Ravi Singh,9923717079,Karnataka,Mysore,Nanjangud,Pulses,Sprinkler,Sowing,2025-03-22 13:57:00
+468,Suresh Yadav,8588596323,Uttar Pradesh,Lucknow,Alambagh,Soybean,Drip,Sowing,2025-09-26 00:45:00
+469,Mahesh Singh,8247800545,Tamil Nadu,Chennai,Tambaram,Soybean,Canal,Flowering,2025-02-06 13:21:00
+470,Arjun Bose,7722154852,Uttar Pradesh,Varanasi,Lanka,Tomato,Drip,Harvesting,2025-09-10 16:42:00
+471,Geeta Patel,8893972240,Uttar Pradesh,Varanasi,Godowlia,Wheat,Rainfed,Flowering,2025-04-08 16:13:00
+472,Neha Reddy,9457297358,Uttar Pradesh,Lucknow,Alambagh,Tomato,Drip,Flowering,2025-02-26 04:09:00
+473,Geeta Jain,7329266873,Maharashtra,Mumbai,Kurla,Soybean,Canal,Sowing,2025-02-16 11:43:00
+474,Aarti Das,8766590174,Punjab,Amritsar,Hall Bazaar,Tomato,Well,Sowing,2025-01-03 17:45:00
+475,Seema Bose,8791161315,Tamil Nadu,Chennai,Velachery,Pulses,Canal,Harvesting,2025-06-09 07:33:00
+476,Vikram Reddy,9960246383,Karnataka,Mysore,Nanjangud,Maize,Rainfed,Vegetative,2025-07-04 23:46:00
+477,Suresh Kumar,9534955692,Karnataka,Bangalore,Hebbal,Onion,Canal,Vegetative,2025-08-09 02:23:00
+478,Arjun Desai,7509731392,Uttar Pradesh,Varanasi,Lanka,Soybean,Rainfed,Sowing,2025-01-28 08:48:00
+479,Sunita Shukla,8670258825,Bihar,Gaya,Bodh Gaya,Sugarcane,Well,Harvesting,2025-01-16 14:27:00
+480,Arjun Verma,9982989168,Maharashtra,Pune,Baramati,Onion,Drip,Flowering,2025-01-05 20:44:00
+481,Geeta Mishra,8258432129,Punjab,Ludhiana,Kila Raipur,Maize,Well,Vegetative,2025-04-03 18:25:00
+482,Meena Yadav,8019602940,Maharashtra,Mumbai,Andheri,Maize,Drip,Flowering,2025-03-13 02:45:00
+483,Arjun Gupta,8428569031,Punjab,Amritsar,Ranjit Avenue,Soybean,Canal,Flowering,2025-02-01 17:56:00
+484,Komal Mishra,7060156371,Bihar,Patna,Kankarbagh,Sugarcane,Well,Vegetative,2025-06-29 20:46:00
+485,Geeta Kumar,9663136406,Rajasthan,Udaipur,Dabok,Sugarcane,Drip,Harvesting,2025-07-28 23:56:00
+486,Sunita Desai,9646008950,Uttar Pradesh,Lucknow,Chowk,Maize,Rainfed,Vegetative,2025-06-23 20:48:00
+487,Mahesh Nair,8859548486,Gujarat,Vadodara,Fatehganj,Maize,Rainfed,Sowing,2025-06-10 21:17:00
+488,Geeta Patel,7128890795,Punjab,Ludhiana,Kila Raipur,Maize,Canal,Harvesting,2025-06-09 05:58:00
+489,Komal Gupta,9042717968,Gujarat,Ahmedabad,Gandhinagar,Rice,Sprinkler,Vegetative,2025-01-24 02:50:00
+490,Geeta Shukla,9857557533,Rajasthan,Jaipur,Malviya Nagar,Soybean,Well,Sowing,2025-07-26 23:26:00
+491,Arjun Patil,7935590696,Gujarat,Surat,Katargam,Pulses,Rainfed,Sowing,2025-08-17 23:39:00
+492,Seema Nair,9084048937,Gujarat,Ahmedabad,Maninagar,Soybean,Sprinkler,Vegetative,2025-07-17 19:06:00
+493,Meena Shukla,8473242002,Rajasthan,Udaipur,Hiran Magri,Tomato,Canal,Harvesting,2025-09-22 14:15:00
+494,Geeta Kumar,7063520619,Maharashtra,Nashik,Yeola,Rice,Well,Sowing,2025-02-08 07:52:00
+495,Suraj Nair,8786354468,Uttar Pradesh,Varanasi,Lanka,Pulses,Drip,Vegetative,2025-02-17 19:58:00
+496,Sunita Chauhan,8077648194,Uttar Pradesh,Lucknow,Alambagh,Rice,Canal,Harvesting,2025-08-06 03:50:00
+497,Mahesh Jain,7099839917,Tamil Nadu,Madurai,Thiruparankundram,Rice,Drip,Vegetative,2025-05-10 17:55:00
+498,Arjun Chauhan,9868091689,Bihar,Gaya,Rampur,Onion,Drip,Flowering,2025-09-27 10:33:00
+499,Kiran Singh,7780366624,Uttar Pradesh,Lucknow,Chowk,Tomato,Well,Flowering,2025-02-04 19:19:00
+500,Vikram Gupta,7671872190,Punjab,Ludhiana,Jagraon,Cotton,Sprinkler,Vegetative,2025-09-05 01:08:00
+501,Suresh Yadav,7494863648,Karnataka,Bangalore,Whitefield,Rice (धान),Drip Irrigation (ड्रिप),Harvesting (कटाई),2025-09-30 12:03:00
+502,Rani Awade,9428753679,Uttar Pradesh,Lucknow,Alambagh,Cotton (कपास),Sprinkler (स्प्रिंकलर),Vegetative (वानस्पतिक),2025-09-30 13:58:16
+503,samiksha bilgaye,7285942957,Uttar Pradesh,Agra,Kiraoli,Sugarcane (गन्ना),Drip Irrigation (ड्रिप),Vegetative (वानस्पतिक),2025-09-30 16:11:27
+504,Srujani Zanzad,7253953729,Uttar Pradesh,Lucknow,Alambagh,Cotton (कपास),Sprinkler (स्प्रिंकलर),Sowing (बुआई),2025-09-30 16:40:09
+505,khushal tiwari,9327594729,Uttar Pradesh,Varanasi,Bhadohi,Cotton (कपास),Canal (नहर),Harvesting (कटाई),2025-09-30 17:17:00
+506,Shweta Tiwari,7942783472,Gujarat,Vadodara,Fatehganj,Rice (धान),Sprinkler (स्प्रिंकलर),Flowering (फूल आना),2025-09-30 22:17:27
+507,Kashish Bhoyar,7328497328,Punjab,Amritsar,Jandiala,Cotton (कपास),Drip Irrigation (ड्रिप),Flowering (फूल आना),2025-10-01 11:37:16

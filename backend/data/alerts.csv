@@ -1,0 +1,51 @@
+alertId,message,district,date
+1,Heavy rainfall alert,Ludhiana,2025-03-01
+2,Drought advisory in this region,Mysore,2025-05-13
+3,Heatwave warning issued,Mumbai,2025-02-10
+4,Heatwave warning issued,Lucknow,2025-04-25
+5,Heatwave warning issued,Bangalore,2025-04-11
+6,Drought advisory in this region,Nashik,2025-03-15
+7,Drought advisory in this region,Chennai,2025-01-20
+8,Heavy rainfall alert,Lucknow,2025-03-19
+9,Heatwave warning issued,Mumbai,2025-02-27
+10,Drought advisory in this region,Lucknow,2025-05-21
+11,Heavy rainfall alert,Pune,2025-02-26
+12,Drought advisory in this region,Jaipur,2025-06-05
+13,Pest outbreak warning,Mysore,2025-05-20
+14,Heatwave warning issued,Ludhiana,2025-04-18
+15,Heavy rainfall alert,Bangalore,2025-02-25
+16,Pest outbreak warning,Chennai,2025-05-11
+17,Heatwave warning issued,Ludhiana,2025-05-22
+18,Pest outbreak warning,Nashik,2025-06-06
+19,Heatwave warning issued,Nashik,2025-03-23
+20,Heavy rainfall alert,Nashik,2025-01-18
+21,Heavy rainfall alert,Ludhiana,2025-06-04
+22,Heavy rainfall alert,Nashik,2025-04-27
+23,Pest outbreak warning,Mysore,2025-03-03
+24,Pest outbreak warning,Ahmedabad,2025-04-24
+25,Heavy rainfall alert,Nashik,2025-05-29
+26,Pest outbreak warning,Pune,2025-03-12
+27,Drought advisory in this region,Mumbai,2025-04-04
+28,Drought advisory in this region,Chennai,2025-06-24
+29,Pest outbreak warning,Pune,2025-06-17
+30,Heavy rainfall alert,Pune,2025-06-14
+31,Heatwave warning issued,Chennai,2025-01-07
+32,Heavy rainfall alert,Jaipur,2025-03-14
+33,Heavy rainfall alert,Mumbai,2025-01-28
+34,Heavy rainfall alert,Chennai,2025-01-14
+35,Heatwave warning issued,Chennai,2025-03-19
+36,Heatwave warning issued,Ludhiana,2025-06-24
+37,Drought advisory in this region,Mysore,2025-02-27
+38,Pest outbreak warning,Bangalore,2025-02-11
+39,Drought advisory in this region,Nashik,2025-05-01
+40,Pest outbreak warning,Jaipur,2025-02-21
+41,Pest outbreak warning,Mysore,2025-06-20
+42,Heavy rainfall alert,Pune,2025-05-30
+43,Drought advisory in this region,Jaipur,2025-04-17
+44,Pest outbreak warning,Jaipur,2025-02-13
+45,Heatwave warning issued,Lucknow,2025-04-05
+46,Heatwave warning issued,Jaipur,2025-06-08
+47,Pest outbreak warning,Bangalore,2025-05-03
+48,Drought advisory in this region,Ludhiana,2025-04-01
+49,Heavy rainfall alert,Ahmedabad,2025-02-09
+50,Pest outbreak warning,Chennai,2025-04-05

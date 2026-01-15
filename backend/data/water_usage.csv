@@ -1,0 +1,101 @@
+id,state,district,waterUsed,waterSaved,date
+1,Punjab,District-10,3968.51,1868.57,2025-05-08
+2,Punjab,District-8,2230.35,609.77,2025-01-09
+3,Bihar,District-1,6657.33,1702.74,2025-03-17
+4,Karnataka,District-3,7468.95,1845.5,2025-02-28
+5,Punjab,District-5,4444.16,535.52,2025-01-03
+6,Tamil Nadu,District-2,2759.6,1883.14,2025-02-21
+7,Tamil Nadu,District-9,5430.9,1683.52,2025-03-07
+8,Punjab,District-7,6059.95,1515.79,2025-01-20
+9,Karnataka,District-3,6712.16,1802.3,2025-06-18
+10,Gujarat,District-1,4967.74,724.38,2025-02-17
+11,Tamil Nadu,District-1,4428.36,255.47,2025-04-15
+12,Punjab,District-9,8604.02,719.88,2025-06-11
+13,Uttar Pradesh,District-4,2099.14,303.25,2025-05-06
+14,Maharashtra,District-5,8233.71,1863.6,2025-01-09
+15,Bihar,District-1,2880.46,619.23,2025-01-15
+16,Uttar Pradesh,District-9,8647.29,333.83,2025-01-17
+17,Tamil Nadu,District-2,8948.89,1350.6,2025-03-17
+18,Karnataka,District-5,8573.85,192.36,2025-02-17
+19,Karnataka,District-1,2532.53,899.54,2025-02-06
+20,Gujarat,District-9,7549.62,1962.22,2025-03-11
+21,Tamil Nadu,District-2,3677.31,1309.07,2025-06-16
+22,Rajasthan,District-5,5078.94,1331.76,2025-05-13
+23,Gujarat,District-5,1720.51,1752.27,2025-06-07
+24,Tamil Nadu,District-2,9970.72,1072.48,2025-03-21
+25,Rajasthan,District-7,6411.45,1896.17,2025-04-04
+26,Tamil Nadu,District-6,8067.23,1147.47,2025-01-20
+27,Uttar Pradesh,District-3,9277.69,511.0,2025-05-23
+28,Bihar,District-7,7260.4,1981.16,2025-01-16
+29,Uttar Pradesh,District-5,2125.94,1439.78,2025-03-30
+30,Punjab,District-7,6094.92,1098.62,2025-06-08
+31,Maharashtra,District-7,7812.85,1329.39,2025-05-11
+32,Punjab,District-9,4422.47,467.1,2025-05-23
+33,Uttar Pradesh,District-1,6089.77,1356.8,2025-06-13
+34,Uttar Pradesh,District-10,5048.54,797.65,2025-05-25
+35,Uttar Pradesh,District-7,8952.0,122.85,2025-01-31
+36,Gujarat,District-1,9855.63,577.29,2025-04-10
+37,Karnataka,District-5,7693.66,302.8,2025-04-30
+38,Maharashtra,District-5,4825.61,1976.69,2025-01-07
+39,Karnataka,District-10,4883.28,1386.47,2025-04-17
+40,Gujarat,District-3,9567.03,1631.67,2025-05-16
+41,Rajasthan,District-1,8859.5,1352.1,2025-01-31
+42,Maharashtra,District-6,1472.01,743.97,2025-03-17
+43,Tamil Nadu,District-10,2828.2,152.69,2025-01-10
+44,Uttar Pradesh,District-10,4487.79,1025.87,2025-03-16
+45,Tamil Nadu,District-6,5698.36,379.98,2025-06-16
+46,Tamil Nadu,District-9,1784.03,1139.93,2025-02-03
+47,Punjab,District-1,1791.05,1043.56,2025-06-15
+48,Maharashtra,District-1,3573.53,462.2,2025-01-09
+49,Bihar,District-4,9095.54,1800.26,2025-05-29
+50,Punjab,District-9,9706.73,447.07,2025-01-09
+51,Uttar Pradesh,District-3,1348.24,1741.07,2025-02-24
+52,Rajasthan,District-4,9063.71,285.39,2025-04-07
+53,Punjab,District-2,9017.95,1790.09,2025-03-07
+54,Uttar Pradesh,District-9,6563.22,657.75,2025-06-14
+55,Rajasthan,District-9,7082.98,1842.0,2025-04-18
+56,Rajasthan,District-7,6953.62,1112.03,2025-03-10
+57,Gujarat,District-9,7639.63,676.74,2025-03-15
+58,Karnataka,District-8,5565.52,455.92,2025-06-16
+59,Maharashtra,District-7,2135.07,388.24,2025-02-24
+60,Tamil Nadu,District-4,6980.29,318.5,2025-06-05
+61,Tamil Nadu,District-2,5247.82,1211.21,2025-01-31
+62,Uttar Pradesh,District-7,3784.65,132.93,2025-04-22
+63,Maharashtra,District-8,6915.96,1583.92,2025-06-27
+64,Gujarat,District-8,1080.81,1325.09,2025-04-23
+65,Tamil Nadu,District-6,8175.62,412.48,2025-01-30
+66,Karnataka,District-1,4070.29,473.59,2025-04-10
+67,Maharashtra,District-7,5037.53,987.52,2025-03-08
+68,Punjab,District-5,5555.77,1963.61,2025-04-03
+69,Punjab,District-9,8059.19,997.5,2025-01-13
+70,Gujarat,District-6,4023.7,1758.69,2025-01-14
+71,Bihar,District-6,7245.21,1231.8,2025-01-03
+72,Gujarat,District-9,5944.77,1106.15,2025-05-28
+73,Maharashtra,District-1,2955.54,1752.0,2025-04-26
+74,Uttar Pradesh,District-7,7820.11,1600.17,2025-04-11
+75,Rajasthan,District-7,4258.47,387.55,2025-02-16
+76,Bihar,District-2,2680.35,156.55,2025-01-02
+77,Maharashtra,District-4,5246.48,1999.64,2025-06-25
+78,Gujarat,District-9,1172.29,337.72,2025-02-21
+79,Gujarat,District-4,2306.12,1152.79,2025-05-07
+80,Karnataka,District-4,7955.21,1570.01,2025-01-11
+81,Karnataka,District-5,7177.94,981.05,2025-04-27
+82,Bihar,District-9,5586.27,1170.49,2025-01-16
+83,Rajasthan,District-1,3300.63,739.73,2025-01-10
+84,Gujarat,District-2,8957.7,700.58,2025-05-11
+85,Rajasthan,District-9,3809.11,1591.36,2025-03-03
+86,Bihar,District-1,3618.26,199.19,2025-03-08
+87,Punjab,District-8,3739.24,599.58,2025-06-24
+88,Maharashtra,District-5,7477.45,1733.59,2025-05-07
+89,Tamil Nadu,District-1,6146.16,539.71,2025-03-09
+90,Tamil Nadu,District-2,3826.64,1246.25,2025-01-31
+91,Punjab,District-7,1071.55,1408.01,2025-01-29
+92,Bihar,District-2,3649.08,1567.54,2025-02-02
+93,Maharashtra,District-4,7541.15,694.28,2025-01-31
+94,Gujarat,District-6,1690.63,992.72,2025-02-15
+95,Uttar Pradesh,District-7,3197.76,1656.07,2025-01-30
+96,Gujarat,District-1,1480.47,367.32,2025-02-22
+97,Uttar Pradesh,District-7,8044.42,1600.6,2025-06-07
+98,Rajasthan,District-6,1617.27,1881.76,2025-03-10
+99,Tamil Nadu,District-7,8281.04,745.99,2025-04-10
+100,Uttar Pradesh,District-6,7882.06,360.43,2025-01-21
